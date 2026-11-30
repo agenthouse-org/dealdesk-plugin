@@ -7,7 +7,7 @@ These notes describe common workflows the DealDesk MCP connector supports. Hosts
 - Deletion is unavailable through MCP and must be done manually in DealDesk. Offer closing as a separate option, explain that the record remains, and wait for explicit agreement before making a substitute change.
 - Prefer the export skill for analysis instead of paging through large lists endlessly.
 - For portfolio publish, always review the preview and confirm before publishing.
-- Skill-gated tools need `dealdesk.discover` with the matching domain first. The server remembers that unlock for the API key or OAuth user.
+- All DealDesk operations are listed as individual tools. Project access and confirmation requirements still apply.
 - **Notes vs email:** use `dealdesk.add_card_note` for internal notes. Log inbound/outbound email with `dealdesk.log_email` (status-update touchpoint). Never store emails as card notes.
 
 ## Shipped skills

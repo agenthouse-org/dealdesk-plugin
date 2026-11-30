@@ -10,7 +10,7 @@ Help the user use DealDesk. Prefer live discovery over memory.
 ## First steps
 
 1. Call `dealdesk.list_skills` and summarize the returned skills in plain language.
-2. If important tools are missing from the current tool list, call `dealdesk.discover` (omit `domain` for the domain list, or pass a domain such as `desk`, `quotes`, `portfolio`, `directory`, `export`, or `portfolio-authoring`).
+2. All available operations are listed as individual tools. `dealdesk.discover` can optionally describe their domains.
 3. Then answer with the command map below and the live skill list.
 
 If MCP is not connected yet, still explain the command map and say which auth path to use.
@@ -52,7 +52,7 @@ Hosts may prefix commands with the plugin name (for example `/dealdesk:dealdesk-
 - Portfolio publish needs preview, then `portfolio_publish` with `confirm=true`.
 - Do not invent prices. Prefer portfolio evaluation and published revision ids.
 - Prefer `/dealdesk-export-analysis` over paging through large lists forever.
-- Skill-gated tools need `dealdesk.discover` with the matching domain first (for example `orders`, `portfolio`, `portfolio-authoring`).
+- All available operations are listed individually; no domain unlock is required.
 - Remind the user that DealDesk tool results may disclose customer data to the AI host and other tools in the conversation, and that they remain responsible for that data.
 
 ## Auth

@@ -7,7 +7,7 @@ description: Preview a DealDesk portfolio publish and confirm only when blockers
 
 Tools: `dealdesk.discover`, `dealdesk.initialize_portfolio_draft`, `dealdesk.portfolio_publish_preview`, `dealdesk.portfolio_publish`
 
-1. Unlock portfolio-authoring tools with `dealdesk.discover` and domain `portfolio-authoring` if needed.
+1. Use the individually listed portfolio authoring tools.
 2. Call `initialize_portfolio_draft` only when no draft exists.
 3. Call `portfolio_publish_preview` and review blockers.
 4. Call `portfolio_publish` only with `confirm=true` when blockers are clear.
